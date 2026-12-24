@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Billion of Everything</title>
+<meta name="description" content="Three silly first-person games about a ridiculous amount of ducks and money. Free, for Windows, best with a controller.">
+<style>
+  :root { --sky1:#3f8fe8; --sky2:#9fd0ff; --grass:#2f9e44; --grass-dark:#237a35; --yellow:#ffcf33; --navy:#17263c; --paper:#fffdf5; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin:0; font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; color:var(--navy); background:var(--grass); line-height:1.55; }
+  a { color:#0b57c2; }
+  .sky { background:linear-gradient(var(--sky1), var(--sky2)); padding:56px 20px 0; text-align:center; overflow:hidden; }
+  h1 { margin:0; font-size:clamp(2rem, 7vw, 4.2rem); line-height:1.05; letter-spacing:.02em; text-transform:uppercase; color:var(--yellow); text-shadow:0 3px 0 var(--navy), 3px 3px 0 var(--navy), -1px 3px 0 var(--navy), 3px 0 0 var(--navy); }
+  .tag { margin:14px 0 0; font-size:clamp(1.05rem, 2.6vw, 1.4rem); color:#fff; text-shadow:0 1px 2px rgba(23,38,60,.6); }
+  .hero { display:block; width:min(960px, 100%); height:auto; margin:32px auto 0; border-radius:14px 14px 0 0; border:4px solid #fff; border-bottom:0; box-shadow:0 10px 30px rgba(23,38,60,.35); }
+  .hill { background:var(--grass); padding:0 20px 56px; }
+  .wrap { width:min(860px, 100%); margin:0 auto; }
+  .card { background:var(--paper); border-radius:14px; padding:26px 28px; margin-top:22px; box-shadow:0 6px 0 var(--grass-dark); }
+  .get { text-align:center; margin-top:0; border-radius:0 0 14px 14px; }
+  .btn { display:inline-block; background:var(--yellow); color:var(--navy); font-weight:800; font-size:1.3rem; text-decoration:none; padding:16px 30px; border-radius:10px; border:3px solid var(--navy); box-shadow:0 5px 0 var(--navy); }
+  .btn:hover, .btn:focus { transform:translateY(2px); box-shadow:0 3px 0 var(--navy); }
+  .btn small { display:block; font-weight:600; font-size:.8rem; opacity:.8; }
+  .sub { margin:14px 0 0; font-size:.95rem; }
+  h2 { margin:0 0 10px; font-size:1.35rem; }
+  .games { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:18px; margin-top:22px; }
+  .game { background:var(--paper); border-radius:14px; overflow:hidden; box-shadow:0 6px 0 var(--grass-dark); }
+  .game img { display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; }
+  .game div { padding:14px 18px 18px; }
+  .game h3 { margin:0 0 4px; font-size:1.15rem; }
+  .game p { margin:0; font-size:.97rem; }
+  ol { margin:0; padding-left:1.3em; }
+  li { margin:4px 0; }
+  .scroll { overflow-x:auto; }
+  table { border-collapse:collapse; width:100%; font-size:.95rem; }
+  th, td { text-align:left; padding:7px 10px; border-bottom:1px solid #e4dfcc; vertical-align:top; }
+  th { font-size:.8rem; text-transform:uppercase; letter-spacing:.05em; color:#55617a; }
+  .small { font-size:.88rem; color:#44506a; }
+  footer { text-align:center; color:#eaffea; font-size:.88rem; padding:26px 20px 40px; }
+  footer a { color:#fff; }
+</style>
+</head>
+<body>
+
+<header class="sky">
+  <h1>A Billion of Everything</h1>
+  <p class="tag">Scoop a million ducks. Then a billion.</p>
+  <img class="hero" src="img/ducks.jpg" width="1280" height="720" alt="First-person view of a green field crowded with yellow, white and pink cartoon ducks under a blue sky with puffy clouds.">
+</header>
+
+<main class="hill">
+<div class="wrap">
+
+  <section class="card get">
+    <a class="btn" href="https://github.com/zombodotcom/a-billion-of-everything/releases/latest/download/ABillionOfEverything.exe">Download for Windows<small>one file, 58 MB, version 0.3.2</small></a>
+    <p class="sub">Free. No install: double-click the file to play. Best with a controller; keyboard and mouse work too.</p>
+    <p class="sub small">Prefer a folder? <a href="https://github.com/zombodotcom/a-billion-of-everything/releases/latest/download/ABillionOfEverything-windows.zip">Download the zip</a> (58 MB), unpack it and run ABillionOfEverything.exe.</p>
+  </section>
+
+  <section class="games" aria-label="The three games">
+    <article class="game">
+      <img src="img/ducks-field.jpg" width="1280" height="720" loading="lazy" alt="Hundreds of ducks on a wide green field with hills behind, and a counter in the corner showing ducks scooped out of a million.">
+      <div><h3>Ducks</h3><p>A huge field with 54,000 ducks on it. Walk into them to scoop them up, spend them in the shop, find the golden duck. The goal is a million. Then a billion.</p></div>
+    </article>
+    <article class="game">
+      <img src="img/money.jpg" width="1280" height="720" loading="lazy" alt="A pile of hundred-dollar bills in a dark vault, with a counter reading the dollars left to burn.">
+      <div><h3>Money</h3><p>A million dollars in $100 bills, and a flame. Burn all of it. The next pile is a billion.</p></div>
+    </article>
+    <article class="game">
+      <img src="img/duck-killer.jpg" width="1280" height="720" loading="lazy" alt="A mob of angry ducks with frowning eyebrows charging at the player under an orange sky.">
+      <div><h3>Duck Killer</h3><p>The ducks are friendly until you pick one up. Then all of them turn on you, and the duck in your hand is your gun. Five waves.</p></div>
+    </article>
+  </section>
+
+  <section class="card">
+    <h2>Windows will warn you about it</h2>
+    <p>The game is not signed, so Windows shows a blue box that says "Windows protected your PC" the first time you run it.</p>
+    <ol>
+      <li>Click <b>More info</b>.</li>
+      <li>Click <b>Run anyway</b>.</li>
+    </ol>
+    <p class="small">Your browser may also ask whether to keep the download. If your antivirus objects to the one-file version, use the zip instead.</p>
+  </section>
+
+  <section class="card">
+    <h2>Controls</h2>
+    <div class="scroll">
+    <table>
+      <tr><th></th><th>Controller (Xbox layout)</th><th>Keyboard and mouse</th></tr>
+      <tr><td>Move</td><td>Left stick</td><td>W A S D</td></tr>
+      <tr><td>Look</td><td>Right stick</td><td>Mouse</td></tr>
+      <tr><td>Pause, options, quit</td><td>Start</td><td>Esc</td></tr>
+      <tr><td>Menus</td><td>Stick or D-pad, A to choose, B to go back</td><td>Arrow keys, Enter, Esc</td></tr>
+      <tr><td>Shop (Ducks, Money)</td><td>X, then A to buy</td><td>Tab, then Enter</td></tr>
+      <tr><td>Map (Ducks)</td><td>Y</td><td>M</td></tr>
+      <tr><td>Burn (Money)</td><td>Hold A</td><td>Hold left mouse button</td></tr>
+      <tr><td>Pick up a duck (Duck Killer)</td><td>A</td><td>E or left mouse button</td></tr>
+      <tr><td>Squeeze the duck (Duck Killer)</td><td>Hold right trigger</td><td>Hold left mouse button</td></tr>
+      <tr><td>Change duck (Duck Killer)</td><td>Y</td><td>Q, mouse wheel, or 1 to 6</td></tr>
+    </table>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Good to know</h2>
+    <p>This is an early demo, so expect rough edges. It needs Windows 10 or 11 (64-bit) and a graphics card. So far it has only been tested on one PC (an RTX 2080).</p>
+    <p class="small">Credits: includes the model <a href="https://sketchfab.com/3d-models/lowpoly-duck-animated-0242fe38361c4bdabadcfddb42eb3325">"Lowpoly Duck (animated)" by wisdom3D</a>, licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Made with Unity.</p>
+  </section>
+
+</div>
+</main>
+
+<footer>
+  Version 0.3.2 &middot; <a href="https://github.com/zombodotcom/a-billion-of-everything/releases">all versions</a>
+</footer>
+
+</body>
+</html>
