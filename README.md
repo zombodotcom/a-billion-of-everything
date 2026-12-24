@@ -11,6 +11,8 @@ Or get the file directly:
 
 The game is not signed, so Windows shows "Windows protected your PC" the first time. Click **More info**, then **Run anyway**.
 
+It saves your progress. The one-file version also keeps itself up to date: each time it starts it asks GitHub for the latest release here and, if that is newer, downloads it and starts that instead. The zip version does not update itself.
+
 | Game | What you do |
 |---|---|
 | **Ducks** | Walk a huge field with 54,000 ducks on it and scoop them up. A million, then a billion. |
