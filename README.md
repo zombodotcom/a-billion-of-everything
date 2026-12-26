@@ -16,7 +16,7 @@ It saves your progress. The one-file version also keeps itself up to date: each 
 | Game | What you do |
 |---|---|
 | **Ducks** | Walk a huge field with 54,000 ducks on it and scoop them up. A million, then a billion. |
-| **Money** | Burn a million dollars in $100 bills. The next pile is a billion. |
+| **Money** | Walk into a heap of loose $100 bills, carry an armful to the fire, burn it. A million dollars, then a billion. |
 | **Duck Killer** | Pick up one duck and the rest turn on you. The duck in your hand is your gun. Five waves. |
 
 This repository only holds the download page and the releases.
